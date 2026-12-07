@@ -70,7 +70,7 @@ contacting anyone: no client is identifiable and no number is asserted.
 
 | Asset | State | Notes |
 |---|---|---|
-| Headshot | In place | `public/papa-nguer.jpg` + `.webp`, 400×400 |
+| Headshot | In place | `public/papa-nguer.jpg` + `.webp`, 800×800 |
 | Personal LinkedIn | In place | Linked from the homepage people block and the Person schema |
 | Credentials | Published | CISSP, TOGAF, Microsoft Azure, Informatica Certified, BSc Computer Science |
 | Role history | Published | About page, sourced from Papa's own record |
@@ -146,7 +146,7 @@ Per §8 of the brief, recorded rather than silently deferred:
   text given to me; I have verified none of it independently. No LinkedIn or
   personal-site URL was supplied, so his card and profile carry no external link
   rather than a guessed one.
-- **Headshot is 400×400.** Adequate at the rendered size (128px) but there is no
+- **Headshot is 800×800** (replaced 2026-12-07). Ample at the rendered size (128px), but there is no
   larger original in the repo if a bigger treatment is ever wanted.
 - **Credentials are unverified from my side.** They were supplied directly and
   are published as given. No certificate numbers or issue dates are held.
