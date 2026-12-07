@@ -63,6 +63,8 @@ export const PARTNERS = [
     url: 'https://www.wisdom.ai/',
     type: PARTNER_TYPES.TECHNOLOGY,
     logo: { webp: '/partners/wisdomai.webp', png: '/partners/wisdomai.png', width: 553, height: 120, displayHeight: 32 },
+    // Partner perspective, a static co-branded page in public/partners/wisdomai/ (English only).
+    article: '/partners/wisdomai/',
     blurb: {
       en: "An AI-native analytics platform that lets business teams ask questions of their data in plain language and get governed, explainable answers. We pair it with a trusted data foundation, so the answers rest on data that is actually correct.",
       fr: "Une plateforme d'analytique native en IA qui permet aux équipes métier de poser des questions sur leurs données en langage courant et d'obtenir des réponses gouvernées et explicables. Nous l'associons à une base de données fiable, pour que les réponses reposent sur des données réellement exactes.",
