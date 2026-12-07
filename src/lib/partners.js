@@ -87,8 +87,9 @@ export const PARTNERS = [
   },
   {
     id: 'k2view',
-    name: 'K2View',
+    name: 'K2view',
     url: 'https://www.k2view.com/',
+    article: '/partners/k2view/',
     type: PARTNER_TYPES.TECHNOLOGY,
     logo: { webp: '/partners/k2view.webp', png: '/partners/k2view.png', width: 439, height: 120, displayHeight: 40 },
     blurb: {
