@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { translations } from "@/components/translations";
 import PrimaryCta from "@/components/PrimaryCta";
 import { CTA_LOCATIONS } from "@/lib/cta";
@@ -74,6 +74,19 @@ export default function Partners({ language }) {
                     {t.partnersVisit}
                     <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                   </a>
+                  {p.article && (
+                    // The partner article is a static English page, so it is a plain link
+                    // (a full page load), marked as English for the other locales.
+                    <a
+                      href={p.article}
+                      hrefLang={language === 'en' ? undefined : 'en'}
+                      onClick={() => trackCta({ label: `${p.id}_article`, location: 'partners_grid', page: 'Partners', language })}
+                      className="mt-2 inline-flex items-center gap-1 self-start font-medium text-blue-600 transition-colors hover:text-blue-700 hover:underline"
+                    >
+                      {t.partnersReadArticle}
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                  )}
                 </div>
               </li>
             ))}
